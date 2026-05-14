@@ -1,0 +1,13 @@
+#para{
+   color:green;
+   font-family: 'Courier New', Courier, monospace;
+   font-size: larger;
+   font-style: italic;
+   font-weight:bold;
+   line-height:normal;
+   text-align: center;
+   text-decoration:underline;
+   text-transform: capitalize;
+   text-shadow:none;
+   letter-spacing: 3px;
+}
